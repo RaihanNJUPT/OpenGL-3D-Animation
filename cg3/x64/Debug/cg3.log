@@ -1,0 +1,8 @@
+﻿  cg3.cpp
+soil2.lib(SOIL2.obj) : warning LNK4099: PDB 'soil2.pdb' was not found with 'soil2.lib(SOIL2.obj)' or at 'D:\computer_graphics\homework3\cg3\x64\Debug\soil2.pdb'; linking object as if no debug info
+soil2.lib(image_DXT.obj) : warning LNK4099: PDB 'soil2.pdb' was not found with 'soil2.lib(image_DXT.obj)' or at 'D:\computer_graphics\homework3\cg3\x64\Debug\soil2.pdb'; linking object as if no debug info
+soil2.lib(wfETC.obj) : warning LNK4099: PDB 'soil2.pdb' was not found with 'soil2.lib(wfETC.obj)' or at 'D:\computer_graphics\homework3\cg3\x64\Debug\soil2.pdb'; linking object as if no debug info
+soil2.lib(image_helper.obj) : warning LNK4099: PDB 'soil2.pdb' was not found with 'soil2.lib(image_helper.obj)' or at 'D:\computer_graphics\homework3\cg3\x64\Debug\soil2.pdb'; linking object as if no debug info
+soil2.lib(image_array.obj) : warning LNK4099: PDB 'soil2.pdb' was not found with 'soil2.lib(image_array.obj)' or at 'D:\computer_graphics\homework3\cg3\x64\Debug\soil2.pdb'; linking object as if no debug info
+LINK : warning LNK4098: defaultlib 'MSVCRT' conflicts with use of other libs; use /NODEFAULTLIB:library
+  cg3.vcxproj -> D:\computer_graphics\homework3\cg3\x64\Debug\cg3.exe
