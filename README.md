@@ -2,7 +2,8 @@
 
 A C++ and OpenGL project I put together for my computer graphics coursework, covering basic 3D animation, custom GLSL shaders, and texture mapping.
 
-![Preview](screenshot%20.png)
+![Uploading screenshort.png…]()
+
 
 ## What's in here
 
